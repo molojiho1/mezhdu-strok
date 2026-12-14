@@ -1,0 +1,19 @@
+{
+  "name": "Между строк",
+  "short_name": "Между строк",
+  "description": "Небольшое тёплое место для Даши от Ярослава",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2b2034",
+  "theme_color": "#2b2034",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
